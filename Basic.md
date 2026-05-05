@@ -124,7 +124,3 @@ Not usually 3 fixed models, but:
 
 ---
 
-## 5. Practical Tips You Can Use Today
-
-### ✏️ Write Dense Prompts
-Use short directives:
